@@ -1,4 +1,3 @@
-
 const CONFIG = {
     dailyAmount: 1.90,
     startDate: "2026-12-01",
